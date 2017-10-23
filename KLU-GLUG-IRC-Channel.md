@@ -1,4 +1,4 @@
-# Installation of IRC channel
+# Joining KLU GLUG IRC channel
 
 IRC Channel-Internet Reley Channel
  It is the platform where every contributer of FOSS will present in the respected channels.
