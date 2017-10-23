@@ -21,3 +21,17 @@ We created a channel with name #kluglug. The irc is accessed through hexchat,pol
 
      `/join #kluglug`
 9. Now you are connected to the **kluglug** irc channel
+### Installation of Polari
+1. Open Terminal using Ctrl+Alt+T
+2. Change to super user
+
+     `$ sudo su`
+3. Run these following commands
+
+     `# apt update`
+
+     `# apt install polari`
+4. After installation open polari
+5. Now click the **+** which is on top left corner
+6. Select **freenode** from the the list.
+7. Type the room name as **kluglug** and click join.
