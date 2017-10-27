@@ -1,8 +1,8 @@
 
 **Git global setup**
 
-git config --global user.name "User name"
-git config --global user.email "name@example.com"
+* git config --global user.name "User name"
+* git config --global user.email "name@example.com"
 
 **Create a new repository**
 
