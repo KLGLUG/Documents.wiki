@@ -6,7 +6,7 @@
 
 **Create a new repository**
 
-* git clone repoURL (Ex: git remote add origin https://code.swecha.org/balaswecha/Mapping-app.git)
+* git clone repoURL (Ex: git clone https://code.swecha.org/balaswecha/Mapping-app.git)
 * cd folderName (Ex: cd Mapping-app)
 * touch README.md
 * git add README.md
